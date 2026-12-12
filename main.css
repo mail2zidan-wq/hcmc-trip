@@ -1,0 +1,12 @@
+body {
+  background: #000040;
+  color: #ff0000;
+  font-family: "Lucida Console", Monaco, monospace;
+  line-height: 1.5;
+}
+
+a {
+  color: #fff;
+  text-decoration: none;
+  border-bottom: solid 2px;
+}
